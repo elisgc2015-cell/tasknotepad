@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskNotepad v1.0 | Elias Gonzalez</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="notepad">
+            <div class="header">
+                <h1>📝 TaskNotepad v1.0</h1>
+                <p class="subtitle">by Elias Gonzalez - proyecto piloto</p>
+                <div class="stats">
+                    <span id="pendingCount">0</span> tareas pendientes
+                </div>
+            </div>
+            
+            <div class="add-task">
+                <input type="text" id="taskInput" placeholder="Escribe una tarea..." autocomplete="off">
+                <button id="addBtn">+ Agregar</button>
+            </div>
+            
+            <div class="task-list-container">
+                <ul id="taskList">
+                    <li class="empty-message">✨ No hay tareas. Agrega una arriba.</li>
+                </ul>
+            </div>
+            
+            <div class="footer">
+                <button id="clearAllBtn" class="danger-btn">🗑️ Limpiar todo</button>
+                <button id="saveBackupBtn" class="secondary-btn">💾 Exportar backup</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
